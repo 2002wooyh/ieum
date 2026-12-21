@@ -1,0 +1,41 @@
+:root {
+  --blue: #1c55eb;
+  --blue-dark: #1445c9;
+  --ink: #101e36;
+  --body: #3c4e68;
+  --muted: #5b6d86;
+  --line: #e1e8f3;
+  --soft: #f4f7fb;
+  --tint: #edf4ff;
+  --warn: #914000;
+  --warn-bg: #fff2de;
+  --red: #b3312b;
+  --red-bg: #fff0ef;
+  --teal: #006e5b;
+  --teal-bg: #e6f7f1;
+  --pad: clamp(20px, 5vw, 28px);
+  --top: calc(66px + env(safe-area-inset-top));
+  --nav: calc(73px + env(safe-area-inset-bottom));
+  --limit: 1192px;
+  --ease: cubic-bezier(0.2, 0.76, 0.23, 1);
+  --spring: cubic-bezier(0.19, 1, 0.3, 1.12);
+  --top-inset: env(safe-area-inset-top, 0px);
+  --bottom-inset: env(safe-area-inset-bottom, 0px);
+  color-scheme: light;
+  font-family: Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  color: var(--ink);
+  background: white;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.024em;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+@media (min-width: 900px) {
+  :root {
+    --top: 80px;
+    --nav: 0px;
+    --pad: 42px;
+  }
+}

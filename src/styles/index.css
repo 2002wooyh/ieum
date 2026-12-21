@@ -1,0 +1,29 @@
+@import './tokens.css';
+@import './base.css';
+@import './home.css';
+@import './library.css';
+@import './audio.css';
+@import './camera.css';
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  *::backdrop {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+.reduced *,
+.reduced *::before,
+.reduced *::after,
+.reduced *::backdrop {
+  animation-duration: 0.001ms !important;
+  animation-delay: 0ms !important;
+  animation-iteration-count: 1 !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}

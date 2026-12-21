@@ -1,0 +1,28 @@
+{
+  "name": "ieum-welding",
+  "version": "1.0.0",
+  "description": "이음 • 카메라와 용접음으로 살펴보는 작업 기록",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24.0"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "0.562.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "onnxruntime-web": "1.22.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.27.2",
+    "typescript": "5.9.3"
+  }
+}
